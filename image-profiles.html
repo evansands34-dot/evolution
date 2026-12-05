@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evolution — Image Profiles</title>
+  <style>
+    :root{color-scheme:dark;--bg:#08080a;--surface:#121217;--ink:#f3f1ef;--muted:#a19da0;--red:#c81325;--line:#302d31}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit}header{padding:22px max(24px,5vw);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+    header strong{letter-spacing:.28em}nav{display:flex;gap:22px}nav a{text-decoration:none;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.14em}
+    main{max-width:1400px;margin:auto;padding:56px max(24px,5vw) 90px}.eyebrow{text-transform:uppercase;letter-spacing:.28em;color:var(--red);font-size:.75rem}
+    h1{font-size:clamp(3rem,8vw,7rem);line-height:.92;margin:16px 0 42px;max-width:850px}h1 em{color:var(--red);font-style:normal}
+    h2{font-size:2rem;margin:0 0 20px}.section{margin-top:64px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+    .profile{background:var(--surface);border:1px solid var(--line)}.profile img{width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#111;display:block}
+    .profile .info{padding:16px}.profile h3{margin:0 0 4px;font-size:1.1rem}.profile p{margin:0;color:var(--muted);font-size:.9rem}
+    .lookbook{display:grid;gap:18px}.lookbook figure{margin:0;background:var(--surface);border:1px solid var(--line)}.lookbook img{display:block;width:100%;height:auto}.lookbook figcaption{padding:14px 18px;color:var(--muted)}
+    .note{color:var(--muted);max-width:70ch;margin:0 0 22px}
+    @media(max-width:600px){header{align-items:flex-start;gap:14px;flex-direction:column}nav{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <header><strong>EVOLUTION</strong><nav><a href="#profiles">Profiles</a><a href="#lookbook">Lookbook</a></nav></header>
+  <main>
+    <span class="eyebrow">New image collection</span>
+    <h1>Step into <em>the future.</em></h1>
+    <section class="section" id="profiles">
+      <h2>Product profiles</h2>
+      <p class="note">The basketball shoe and the available shirt image are shown as separate profiles. The other five shirt image files were not present as usable images, so they are not duplicated or presented as separate products.</p>
+      <div class="grid">
+        <article class="profile"><img src="assets/shoe.png" alt="Black, red and white Evolution high-top basketball shoe"><div class="info"><h3>Evolution Basketball Shoe</h3><p>Basketball footwear · Black / Red / White</p></div></article>
+        <article class="profile"><img src="assets/shirt-6.png" alt="Evolution shirt profile 6"><div class="info"><h3>Evolution Tee 6</h3><p>Graphic tee · Evolution collection</p></div></article>
+      </div>
+    </section>
+    <section class="section" id="lookbook">
+      <h2>Lookbook</h2>
+      <p class="note">Full collection collages supplied for the lookbook.</p>
+      <div class="lookbook">
+        <figure><img src="assets/lookbook-2.png" alt="Evolution apparel and accessories collection collage"><figcaption>Evolution collection — apparel and accessories</figcaption></figure>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
